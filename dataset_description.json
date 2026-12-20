@@ -1,0 +1,39 @@
+{
+  "Name": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ge, Qiong",
+    "Li, Xu",
+    "Meiqi Yu",
+    "Quanwei Shen",
+    "HuilingZhou",
+    "Jiamei Lu"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.57760/sciencedb.14924",
+    "https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777",
+    "https://doi.org/10.12074/202411.00062"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f1ef712333",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.57760/sciencedb.14924",
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.12074/202411.00062).",
+  "EthicsApprovals": [
+    "上海师范大学伦理委员会 (2023 No. 083)"
+  ],
+  "Version": "1.0.10"
+}

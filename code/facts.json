@@ -1,0 +1,50 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "stated",
+      "source": "every NIRStar header <recording>.hdr of the release (49 headers incl. folder 20 and the duplicate folders 44-46), [ImagingParameters] Wavelengths",
+      "quote": "Wavelengths=\"760\t850\"",
+      "note": "Homer .nirs copies agree: SD.Lambda = [760 850] (folders 1 and 20 checked)"
+    },
+    "sampling_frequency": {
+      "value": 2.604167,
+      "confidence": "stated",
+      "source": "every NIRStar header <recording>.hdr of the release, [ImagingParameters] SamplingRate",
+      "quote": "SamplingRate=2.604167",
+      "note": "24 time-multiplexed sources (Steps=24); Homer .nirs time step 0.384 s = 2.60417 Hz. The paper abstract does not state a rate."
+    },
+    "device": {
+      "value": "NIRx NIRScoutX 64x32 (NIRStar 15.2), LED sources, 24 sources x 24 detectors",
+      "confidence": "stated",
+      "source": "every NIRStar header <recording>.hdr of the release, [GeneralInfo] and [ImagingParameters]",
+      "quote": "Device=\"NIRScoutX 64x32\" Source=\"LED\" NIRStar=\"15.2\" Sources=24 Detectors=24",
+      "note": "Paper: Ge Q., Li X., Yu M., Shen Q., Zhou H., Lu J. (2024) 'The effect of empathy on emotional response to Pipa music: Evidence from fNIRS', ChinaXiv:202411.00062, doi:10.12074/202411.00062 (abstract read; full text not retrievable on 2026-11)"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) per source-detector pair and wavelength, from the NIRStar .wl1 (760 nm) and .wl2 (850 nm) files; values unchanged (NIRStar raw detector output, arbitrary units)",
+      "confidence": "stated",
+      "source": "release NIRStar files .hdr/.wl1/.wl2; scripts/fnirs_bids/readers.py read_nirx",
+      "quote": "[DataStructure] S-D-Key with 576 source-detector entries; .wl1 of folder 1: 6215 rows x 576 columns",
+      "note": "The paper analysed HbO only; no Hb values are in the converted files."
+    },
+    "layout": {
+      "value": "81 source-detector channels selected by the header S-D-Mask (162 SNIRF channels = 81 pairs x 2 wavelengths), same in every recording",
+      "confidence": "stated",
+      "source": "every NIRStar header <recording>.hdr S-D-Mask; paper abstract",
+      "quote": "paper: \"fNIRS was used to record the concentration of oxyhemoglobin (HbO) across 81 channels of the whole brain\"; Homer .nirs SD.MeasList 162 rows",
+      "note": "ChanDis in the header lists 30.0 mm for all 81 channels (NIRStar default, not measured distances)"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

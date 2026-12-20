@@ -1,0 +1,27 @@
+{
+ "formats": [
+  "nirx"
+ ],
+ "include_regex": "^V1/(?:n=46/)?\\d+/NIRS-[^/]+\\.wl1$",
+ "subject_regex": "^V1/(?:n=46/)?(\\d+)/NIRS-[^/]+\\.wl1$",
+ "task": "music",
+ "subjects_expected": 45,
+ "subjects_evidence": "The release V1/ holds participant folders 1-23 and 44-46 at the top level and 24-46 under V1/n=46/ (46 numbered folders; 44-46 stored twice, byte-identical .wl1/.wl2, read once). 45 folders hold NIRx raw light-intensity files (.wl1/.wl2/.hdr); folder 20 has only the header, a Homer .nirs copy and nirsSPM results (no .wl1/.wl2), and is not converted. Paper (Ge et al. 2024, ChinaXiv 202411.00062, abstract): 49 university students with high and low empathy took part in the fNIRS experiment.",
+ "paper_doi": "10.12074/202411.00062",
+ "events_file": {
+  "from": "\\.wl1$",
+  "to": ".evt",
+  "format": "nirx_evt",
+  "replace_stim": true
+ },
+ "events_source_note": "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded",
+ "events_note": "trial_type is the NIRx trigger code of the release .evt files (1, 2, 3, 4; one 7 in sub-33 and sub-43). The release does not define the codes. Paper: 14 Pipa excerpts, 7 of positive and 7 of negative emotional valence, each followed by ratings; codes 2 and 4 occur 7 times each and code 3 14 times, but the mapping of codes to valence or to excerpt and rating periods is not stated. Event durations are not stated (n/a).",
+ "not_converted_note": "Not converted: folder 20 (no .wl1/.wl2 light-intensity files; its Homer .nirs copy is not used), the Homer .nirs copies of the other folders (same light intensities as the .wl1/.wl2 files: checked on folder 1, first samples equal), the NIRx side files (.avg, .dat, .inf, .set, .tpl, _config.txt, _probeInfo.mat, _nirsInfo.mat, digpts.txt), the Detectors/, Conditions/ and nirsSPM/ folders (nirsSPM condition files and HbO results), the E-Prime .edat3 files and the behavioural/participant table (.sav). They stay available from the source repository.",
+ "known_gaps": [
+  "folder 20 has no NIRx light-intensity files (.wl1/.wl2) in the release: 45 of the 46 participant folders are converted; the paper reports 49 participants",
+  "group (high / low empathy) and demographics are in the release SPSS table (.sav) and are not joined to participants.tsv",
+  "optode positions are not converted: the release has the NIRx template positions of the probe (probeInfo.mat, digpts.txt), the same for every participant; the NIRx .hdr/.wl files hold none",
+  "the SNIRF stim groups hold the NIRStar header markers as recorded online; events.tsv holds the release .evt events (see Events)"
+ ],
+ "coord_description": "No positions in the converted NIRx header files; optodes.tsv coordinates are n/a and the SNIRF position arrays are zero placeholders. Template positions exist in the release (probeInfo.mat, digpts.txt)."
+}

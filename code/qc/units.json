@@ -1,0 +1,59 @@
+{
+ "id": "sciencedb_670f27aa129fd9344a03237b",
+ "qc_version": "qc-1",
+ "tree": "<WORK_DIR>",
+ "n_recordings": 45,
+ "n_read": 45,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 45,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 45
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 7290
+   },
+   "units_snirf": {
+    "none": 7290
+   },
+   "median_channel_sd_p50": 0.0150012,
+   "median_channel_sd_range": [
+    0.0110888,
+    0.0631925
+   ],
+   "median_level_p50": 0.336605,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "2.60417": 45
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 1e-06,
+  "time_unit": {
+   "s": 45
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 45,
+  "events_total": 1305,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 18.0
+}

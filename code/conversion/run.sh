@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Re-run the BIDS conversion of sciencedb_670f27aa129fd9344a03237b from sourcedata/sciencedb_670f27aa129fd9344a03237b/ (converter commit f1ef712333).
+# usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
+# Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
+# (code/conversion/inputs/); reproduce.py points it at sourcedata/sciencedb_670f27aa129fd9344a03237b/ instead of the campaign path
+# (<WORK_DIR>). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
+set -euo pipefail
+ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
+HERE=$ROOT/code/conversion
+cd "$HERE/scripts"
+python "$HERE/reproduce.py" --id sciencedb_670f27aa129fd9344a03237b --source "$ROOT/sourcedata/sciencedb_670f27aa129fd9344a03237b" --inputs "$HERE/inputs" \
+  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/sciencedb_670f27aa129fd9344a03237b.json" --commit f1ef712333

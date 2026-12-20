@@ -1,0 +1,18 @@
+{
+ "id": "sciencedb_670f27aa129fd9344a03237b",
+ "cid": "sciencedb:670f27aa129fd9344a03237b",
+ "decision": "convert",
+ "reason": "goal300 unblock (= doi 10.57760/sciencedb.14924)",
+ "family": "other",
+ "fam_order": "6",
+ "hours": "26.86",
+ "participants": "45",
+ "format": "mat:486,dat:250,evt:97,txt:96,hdr:49,inf:49,set:49,tpl:49",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "6.84",
+ "n_files": "1364",
+ "bids_compliant": "unknown",
+ "local_path": "<WORK_DIR>",
+ "title": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)"
+}

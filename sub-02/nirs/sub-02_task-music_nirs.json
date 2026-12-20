@@ -1,0 +1,52 @@
+{
+  "TaskName": "music",
+  "SamplingFrequency": 2.60417,
+  "NIRSChannelCount": 162,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 24,
+  "RecordingDuration": 2115.46,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScoutX 64x32",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760.0,
+        850.0
+      ],
+      "Confidence": "stated",
+      "Source": "every NIRStar header <recording>.hdr of the release (49 headers incl. folder 20 and the duplicate folders 44-46), [ImagingParameters] Wavelengths",
+      "Quote": "Wavelengths=\"760\t850\"",
+      "Note": "Homer .nirs copies agree: SD.Lambda = [760 850] (folders 1 and 20 checked)"
+    },
+    "sampling_frequency": {
+      "Value": 2.604167,
+      "Confidence": "stated",
+      "Source": "every NIRStar header <recording>.hdr of the release, [ImagingParameters] SamplingRate",
+      "Quote": "SamplingRate=2.604167",
+      "Note": "24 time-multiplexed sources (Steps=24); Homer .nirs time step 0.384 s = 2.60417 Hz. The paper abstract does not state a rate."
+    },
+    "device": {
+      "Value": "NIRx NIRScoutX 64x32 (NIRStar 15.2), LED sources, 24 sources x 24 detectors",
+      "Confidence": "stated",
+      "Source": "every NIRStar header <recording>.hdr of the release, [GeneralInfo] and [ImagingParameters]",
+      "Quote": "Device=\"NIRScoutX 64x32\" Source=\"LED\" NIRStar=\"15.2\" Sources=24 Detectors=24",
+      "Note": "Paper: Ge Q., Li X., Yu M., Shen Q., Zhou H., Lu J. (2024) 'The effect of empathy on emotional response to Pipa music: Evidence from fNIRS', ChinaXiv:202411.00062, doi:10.12074/202411.00062 (abstract read; full text not retrievable on 2026-11)"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) per source-detector pair and wavelength, from the NIRStar .wl1 (760 nm) and .wl2 (850 nm) files; values unchanged (NIRStar raw detector output, arbitrary units)",
+      "Confidence": "stated",
+      "Source": "release NIRStar files .hdr/.wl1/.wl2; scripts/fnirs_bids/readers.py read_nirx",
+      "Quote": "[DataStructure] S-D-Key with 576 source-detector entries; .wl1 of folder 1: 6215 rows x 576 columns",
+      "Note": "The paper analysed HbO only; no Hb values are in the converted files."
+    },
+    "layout": {
+      "Value": "81 source-detector channels selected by the header S-D-Mask (162 SNIRF channels = 81 pairs x 2 wavelengths), same in every recording",
+      "Confidence": "stated",
+      "Source": "every NIRStar header <recording>.hdr S-D-Mask; paper abstract",
+      "Quote": "paper: \"fNIRS was used to record the concentration of oxyhemoglobin (HbO) across 81 channels of the whole brain\"; Homer .nirs SD.MeasList 162 rows",
+      "Note": "ChanDis in the header lists 30.0 mm for all 81 channels (NIRStar default, not measured distances)"
+    }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

@@ -1,0 +1,2302 @@
+{
+  "id": "sciencedb_670f27aa129fd9344a03237b",
+  "cid": "sciencedb:670f27aa129fd9344a03237b",
+  "format": "nirx",
+  "formats_seen": {
+    "nirx": 45,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 45,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6215,
+      "n_times_out": 6215,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6215,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2327.807702,
+      "events_min_onset_s": 99.07198732,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2386.56,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5371,
+      "n_times_out": 5371,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5371,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2019.455742,
+      "events_min_onset_s": 42.23999459,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2062.46,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5614,
+      "n_times_out": 5614,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 16,
+      "events_out": 16,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5614,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 16,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 16,
+      "events_tsv": 29,
+      "events_max_onset_s": 2106.62373,
+      "events_min_onset_s": 36.47999533,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2155.78,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5105,
+      "n_times_out": 5105,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5105,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1910.783755,
+      "events_min_onset_s": 84.86398914,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1960.32,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5498,
+      "n_times_out": 5498,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5498,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2059.775736,
+      "events_min_onset_s": 11.13599857,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2111.23,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5504,
+      "n_times_out": 5504,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 30,
+      "events_out": 30,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5504,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 30,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 30,
+      "events_tsv": 29,
+      "events_max_onset_s": 2067.455735,
+      "events_min_onset_s": 137.4719824,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2113.54,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4831,
+      "n_times_out": 4831,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4831,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1807.487769,
+      "events_min_onset_s": 47.61599391,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1855.1,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6381,
+      "n_times_out": 6381,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6381,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2404.223692,
+      "events_min_onset_s": 97.53598752,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2450.3,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4875,
+      "n_times_out": 4875,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4875,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1826.303766,
+      "events_min_onset_s": 41.47199469,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1872.0,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6871,
+      "n_times_out": 6871,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6871,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2597.375668,
+      "events_min_onset_s": 92.92798811,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2638.46,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6093,
+      "n_times_out": 6093,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6093,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2293.631706,
+      "events_min_onset_s": 110.2079859,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2339.71,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5509,
+      "n_times_out": 5509,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5509,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2068.607735,
+      "events_min_onset_s": 54.91199297,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2115.46,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6044,
+      "n_times_out": 6044,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6044,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2230.655714,
+      "events_min_onset_s": 35.71199543,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2320.9,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4817,
+      "n_times_out": 4817,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4817,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 1754.111775,
+      "events_min_onset_s": 38.78399504,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1849.73,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6130,
+      "n_times_out": 6130,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6130,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2298.239706,
+      "events_min_onset_s": 165.8879788,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2353.92,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5558,
+      "n_times_out": 5558,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5558,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2087.423733,
+      "events_min_onset_s": 44.15999435,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2134.27,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5419,
+      "n_times_out": 5419,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5419,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2024.831741,
+      "events_min_onset_s": 48.38399381,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2080.9,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-46/nirs/sub-46_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5985,
+      "n_times_out": 5985,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5985,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2252.927712,
+      "events_min_onset_s": 47.61599391,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2298.24,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4971,
+      "n_times_out": 4971,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4971,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 1858.559762,
+      "events_min_onset_s": 45.69599415,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1908.86,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4772,
+      "n_times_out": 4772,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4772,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 1787.903771,
+      "events_min_onset_s": 102.5279869,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1832.45,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6190,
+      "n_times_out": 6190,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6190,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2317.055703,
+      "events_min_onset_s": 84.47998919,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2376.96,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5616,
+      "n_times_out": 5616,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5616,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2107.39173,
+      "events_min_onset_s": 84.09598924,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2156.54,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5304,
+      "n_times_out": 5304,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5304,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 1984.895746,
+      "events_min_onset_s": 76.03199027,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2036.74,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4703,
+      "n_times_out": 4703,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4703,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 8,
+      "events_tsv": 29,
+      "events_max_onset_s": 1726.463779,
+      "events_min_onset_s": 38.78399504,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1805.95,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5669,
+      "n_times_out": 5669,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 30,
+      "events_out": 30,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5669,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 30,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 30,
+      "events_tsv": 29,
+      "events_max_onset_s": 2130.047727,
+      "events_min_onset_s": 36.47999533,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2176.9,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5951,
+      "n_times_out": 5951,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 30,
+      "events_out": 30,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5951,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 30,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 30,
+      "events_tsv": 29,
+      "events_max_onset_s": 2180.351721,
+      "events_min_onset_s": 77.18399012,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2285.18,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5580,
+      "n_times_out": 5580,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5580,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2093.567732,
+      "events_min_onset_s": 39.55199494,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2142.72,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5656,
+      "n_times_out": 5656,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5656,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2121.599728,
+      "events_min_onset_s": 67.9679913,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2171.9,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5616,
+      "n_times_out": 5616,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 8,
+      "events_out": 8,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5616,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 8,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 8,
+      "events_tsv": 29,
+      "events_max_onset_s": 2110.46373,
+      "events_min_onset_s": 36.47999533,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2156.54,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6782,
+      "n_times_out": 6782,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 16,
+      "events_out": 16,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6782,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 16,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 16,
+      "events_tsv": 29,
+      "events_max_onset_s": 2558.207673,
+      "events_min_onset_s": 36.47999533,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2604.29,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-31/nirs/sub-31_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4922,
+      "n_times_out": 4922,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4922,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1840.895764,
+      "events_min_onset_s": 134.3999828,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1890.05,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-32/nirs/sub-32_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5658,
+      "n_times_out": 5658,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5658,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2124.287728,
+      "events_min_onset_s": 91.00798835,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2172.67,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-33/nirs/sub-33_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5899,
+      "n_times_out": 5899,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5899,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2194.175719,
+      "events_min_onset_s": 123.6479842,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2265.22,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-34/nirs/sub-34_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6207,
+      "n_times_out": 6207,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 18,
+      "events_out": 18,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6207,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 18,
+        "placeholder_rows": 0,
+        "duplicate_rows": 1
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 18,
+      "events_tsv": 29,
+      "events_max_onset_s": 2334.719701,
+      "events_min_onset_s": 84.47998919,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2383.49,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5492,
+      "n_times_out": 5492,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5492,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2067.071735,
+      "events_min_onset_s": 44.5439943,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2108.93,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-36/nirs/sub-36_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5290,
+      "n_times_out": 5290,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5290,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1992.959745,
+      "events_min_onset_s": 61.43999214,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2031.36,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-37/nirs/sub-37_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5451,
+      "n_times_out": 5451,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5451,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2048.639738,
+      "events_min_onset_s": 67.9679913,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2093.18,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-38/nirs/sub-38_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5864,
+      "n_times_out": 5864,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5864,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2208.767717,
+      "events_min_onset_s": 50.68799351,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2251.78,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-39/nirs/sub-39_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5575,
+      "n_times_out": 5575,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5575,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2099.327731,
+      "events_min_onset_s": 67.9679913,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2140.8,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-40/nirs/sub-40_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 6162,
+      "n_times_out": 6162,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 6162,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2313.983704,
+      "events_min_onset_s": 71.03999091,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2366.21,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-41/nirs/sub-41_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5168,
+      "n_times_out": 5168,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5168,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1940.351752,
+      "events_min_onset_s": 49.53599366,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1984.51,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-42/nirs/sub-42_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 4670,
+      "n_times_out": 4670,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 4670,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 1738.367777,
+      "events_min_onset_s": 74.11199051,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 1793.28,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-43/nirs/sub-43_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5660,
+      "n_times_out": 5660,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 28,
+      "events_out": 28,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5660,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 28,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 28,
+      "events_tsv": 29,
+      "events_max_onset_s": 2125.439728,
+      "events_min_onset_s": 115.1999853,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2173.44,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-44/nirs/sub-44_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5658,
+      "n_times_out": 5658,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5658,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2121.599728,
+      "events_min_onset_s": 43.00799449,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2172.67,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    },
+    {
+      "bids": "sub-45/nirs/sub-45_task-music_nirs.snirf",
+      "format": "nirx",
+      "src_exts": [
+        "wl1"
+      ],
+      "n_times_src": 5487,
+      "n_times_out": 5487,
+      "n_ch_src": 162,
+      "n_ch_out": 162,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 2.60416700000028,
+      "fs_out": 2.60416700000028,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 29,
+      "events_out": 29,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 5487,
+      "mne_n_ch": 162,
+      "notes": [
+        "NIRx export: events from hdr; positions (probeInfo.mat) not converted",
+        "events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded"
+      ],
+      "events_stats": {
+        "raw_rows": 29,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "events_file",
+      "events_expected": 29,
+      "events_replaced_stim_rows": 29,
+      "events_tsv": 29,
+      "events_max_onset_s": 2064.767736,
+      "events_min_onset_s": 34.55999558,
+      "events_onset_unparsable": 0,
+      "fs": 2.60417,
+      "duration_s": 2107.01,
+      "pos_dim": 0,
+      "n_channels": 162,
+      "types": {
+        "NIRSCWAMPLITUDE": 162
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 45
+  },
+  "subjects": 45,
+  "subjects_census": "32",
+  "subjects_expected": 45,
+  "events_beyond_recording_ok": [],
+  "hours": 26.858,
+  "n_ok": 45,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 99.9,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "stated"
+    },
+    "sampling_frequency": {
+      "value": 2.604167,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "NIRx NIRScoutX 64x32 (NIRStar 15.2), LED sources, 24 sources x 24 detectors",
+      "confidence": "stated"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) per source-detector pair and wavelength, from the NIRStar .wl1 (760 nm) and .wl2 (850 nm) files; values unchanged (NIRStar raw detector output, arbitrary units)",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "81 source-detector channels selected by the header S-D-Mask (162 SNIRF channels = 81 pairs x 2 wavelengths), same in every recording",
+      "confidence": "stated"
+    }
+  }
+}
