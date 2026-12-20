@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)",
-  "description": "This dataset contains behavioural and functional near-infrared spectroscopy (fNIRS) recordings from 45 healthy participants listening to Pipa music, collected to examine how empathy affects emotional responses to music. Subjective emotional responses were measured with a three-dimensional model (potency, energy arousal, tension) and categorical models (6 basic emotions, 9 aesthetic emotions). The data are a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScoutX 64x32 continuous-wave system (LED sources, 760 and 850 nm, 2.604 Hz sampling) covering 81 source-detector channels across the whole brain. Raw NIRx recordings were converted to SNIRF 1.1 without filtering or resampling, and events were taken from the .evt files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings and behavioural measures from 45 healthy participants listening to Pipa music, collected to study how empathy affects emotional responses to music. Emotional responses were assessed with a three-dimensional model (potency, energy arousal, tension) and categorical models (6 basic emotions, 9 aesthetic emotions). The recordings are a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRScoutX 64x32 system (LED sources, 760 and 850 nm wavelengths, 2.604 Hz sampling rate) with 81 source-detector channels covering the whole brain. Participants performed a music listening task, and events were derived from NIRx .evt marker files. Raw continuous-wave intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,27 +19,23 @@
       "term": "fNIRS"
     },
     {
-      "term": "empathy"
-    },
-    {
-      "term": "music"
-    },
-    {
-      "term": "emotion"
-    },
-    {
-      "term": "Pipa"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "Empathy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "Pipa music"
     }
   ],
   "related_identifiers": [
@@ -84,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "10a60352b96e0a0e3c94c378db6a993950d5a748a472608f9d6753a02aa40787"
+  "source_hash": "c3722333f076ef05c916d2c41233618f19b88e09399802cefb9ddc8274f123a6"
 }
