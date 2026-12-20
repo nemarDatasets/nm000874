@@ -1,114 +1,563 @@
 # Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-Subjective indicators were measured using a three-dimensional model of emotion (potency, energy arousal, tension) and a categorical model (6 basic emotions, 9 aesthetic emotions) to measure the results of musical emotional responses. Subjective indicators were measured using a three-dimensional [...]
-
-
-## Citation and contact
-
-Ge, Qiong, Li, Xu, Meiqi Yu, Quanwei Shen, HuilingZhou, Jiamei Lu. "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)". https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777. This deposit is a converted from upstream recordings BIDS conversion of that release.
-
-## Source
-
-- Repository: sciencedb (sciencedb:670f27aa129fd9344a03237b)
-- Dataset DOI: https://doi.org/10.57760/sciencedb.14924
-- URL: https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777
-- Creators (repository metadata): Ge, Qiong; Li, Xu; Meiqi Yu; Quanwei Shen; HuilingZhou; Jiamei Lu
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.12074/202411.00062 [dataset config (reviewed)]
-
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: 上海师范大学伦理委员会 (2023 No. 083).
-
+NEMAR BIDS-NIRS release of the ScienceDB dataset identified by DOI [10.57760/sciencedb.14924](https://doi.org/10.57760/sciencedb.14924). The dataset is licensed CC-BY-4.0.
 
 ## At a glance
 
-- 45 participant(s); 45 SNIRF recording(s); task(s): music; device (sidecar): NIRx Medizintechnik GmbH NIRScoutX 64x32; sampling 2.60417 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- Subjects: **45** (`sub-01` through `sub-46`, with `sub-20` absent).
+- Sessions: **0** session labels; recordings are organized directly under each subject.
+- Recordings: **45** task-music SNIRF recordings.
+- Device: NIRx Medizintechnik GmbH NIRScoutX 64x32.
+- Sampling rate: **2.60417 Hz for every recording**.
+- Channel count: **162 channels for every recording**.
 
-## Contents of this copy
+## Recording metadata
 
-- Recordings converted: 45 of 45 selected (nirx files in the release); subjects: 45; total duration: 26.858 h.
-- fNIRS recording files found by the census, by format: {'nirx': 45}. Only the nirx files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 486, 'nirs': 48, 'edat3': 46, 'sav': 1}. They stay available from the source repository.
-- Not converted: folder 20 (no .wl1/.wl2 light-intensity files; its Homer .nirs copy is not used), the Homer .nirs copies of the other folders (same light intensities as the .wl1/.wl2 files: checked on folder 1, first samples equal), the NIRx side files (.avg, .dat, .inf, .set, .tpl, _config.txt, _probeInfo.mat, _nirsInfo.mat, digpts.txt), the Detectors/, Conditions/ and nirsSPM/ folders (nirsSPM condition files and HbO results), the E-Prime .edat3 files and the behavioural/participant table (.sav). They stay available from the source repository.
-- Tasks (BIDS task labels): music.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 7290}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+Every recording has the same channel count and sampling rate:
 
-## Participants
+| Recording | Channels | Sampling rate (Hz) |
+|---|---:|---:|
+| `sub-01_task-music` | 162 | 2.60417 |
+| `sub-02_task-music` | 162 | 2.60417 |
+| `sub-03_task-music` | 162 | 2.60417 |
+| `sub-04_task-music` | 162 | 2.60417 |
+| `sub-05_task-music` | 162 | 2.60417 |
+| `sub-06_task-music` | 162 | 2.60417 |
+| `sub-07_task-music` | 162 | 2.60417 |
+| `sub-08_task-music` | 162 | 2.60417 |
+| `sub-09_task-music` | 162 | 2.60417 |
+| `sub-10_task-music` | 162 | 2.60417 |
+| `sub-11_task-music` | 162 | 2.60417 |
+| `sub-12_task-music` | 162 | 2.60417 |
+| `sub-13_task-music` | 162 | 2.60417 |
+| `sub-14_task-music` | 162 | 2.60417 |
+| `sub-15_task-music` | 162 | 2.60417 |
+| `sub-16_task-music` | 162 | 2.60417 |
+| `sub-17_task-music` | 162 | 2.60417 |
+| `sub-18_task-music` | 162 | 2.60417 |
+| `sub-19_task-music` | 162 | 2.60417 |
+| `sub-21_task-music` | 162 | 2.60417 |
+| `sub-22_task-music` | 162 | 2.60417 |
+| `sub-23_task-music` | 162 | 2.60417 |
+| `sub-24_task-music` | 162 | 2.60417 |
+| `sub-25_task-music` | 162 | 2.60417 |
+| `sub-26_task-music` | 162 | 2.60417 |
+| `sub-27_task-music` | 162 | 2.60417 |
+| `sub-28_task-music` | 162 | 2.60417 |
+| `sub-29_task-music` | 162 | 2.60417 |
+| `sub-30_task-music` | 162 | 2.60417 |
+| `sub-31_task-music` | 162 | 2.60417 |
+| `sub-32_task-music` | 162 | 2.60417 |
+| `sub-33_task-music` | 162 | 2.60417 |
+| `sub-34_task-music` | 162 | 2.60417 |
+| `sub-35_task-music` | 162 | 2.60417 |
+| `sub-36_task-music` | 162 | 2.60417 |
+| `sub-37_task-music` | 162 | 2.60417 |
+| `sub-38_task-music` | 162 | 2.60417 |
+| `sub-39_task-music` | 162 | 2.60417 |
+| `sub-40_task-music` | 162 | 2.60417 |
+| `sub-41_task-music` | 162 | 2.60417 |
+| `sub-42_task-music` | 162 | 2.60417 |
+| `sub-43_task-music` | 162 | 2.60417 |
+| `sub-44_task-music` | 162 | 2.60417 |
+| `sub-45_task-music` | 162 | 2.60417 |
+| `sub-46_task-music` | 162 | 2.60417 |
 
-- participants.tsv lists the 45 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
-- Census value, population: Healthy (source: paper (gold)).
+## Source and citation
 
-## Conversion
+- Source dataset: ScienceDB, version `1`, DOI [10.57760/sciencedb.14924](https://doi.org/10.57760/sciencedb.14924).
+- Source URL: https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777
+- Authors: Ge, Qiong; Li, Xu; Meiqi Yu; Quanwei Shen; HuilingZhou; Jiamei Lu.
+- Associated paper: [10.12074/202411.00062](https://doi.org/10.12074/202411.00062).
+- Licence: CC-BY-4.0 ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
 
-- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. Source participant codes are preserved as anonymized BIDS subject labels; no separate crosswalk table is shipped.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted; events.tsv from the release file <recording>.evt next to each .hdr (NIRx evt rows: sample index + 8 trigger bits, code = bit 1 + 2 x bit 2 + 4 x bit 3 ...; onset = sample index / 2.604167 Hz from the first sample, as MNE's NIRx reader does). Every one of the 45 .evt files holds the same sequence: code 1 once (first marker), code 3 14 times, codes 2 and 4 7 times each (sub-33 and sub-43: one code 3 is a code 7). The NIRStar header [Markers] list (the online trigger log) differs from the .evt in most recordings (other codes 1-29, missing or extra markers); it stays in the SNIRF stim groups as recorded.
+## Conversion notes
 
-## Data provenance
+The 45 NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. Channel tables contain 162 channels per recording. Event tables preserve the converted trigger events. Optode coordinates are unavailable in the source recordings and are represented as `n/a` in the optode tables.
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 760.0, 850.0 | every NIRStar header <recording>.hdr of the release (49 headers incl. folder 20 and the duplicate folders 44-46), [ImagingParameters] Wavelengths | Wavelengths="760 850" | stated |
-| Sampling frequency (Hz) | 2.604167 | every NIRStar header <recording>.hdr of the release, [ImagingParameters] SamplingRate | SamplingRate=2.604167 | stated |
-| Device | NIRx NIRScoutX 64x32 (NIRStar 15.2), LED sources, 24 sources x 24 detectors | every NIRStar header <recording>.hdr of the release, [GeneralInfo] and [ImagingParameters] | Device="NIRScoutX 64x32" Source="LED" NIRStar="15.2" Sources=24 Detectors=24 | stated |
-| Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE) per source-detecto... | release NIRStar files .hdr/.wl1/.wl2; scripts/fnirs_bids/readers.py read_nirx | [DataStructure] S-D-Key with 576 source-detector entries; .wl1 of folder 1: 6215 rows x 576 columns | stated |
-| Channel layout | 81 source-detector channels selected by the header S-D-Mask (162 SNIRF channe... | every NIRStar header <recording>.hdr S-D-Mask; paper abstract | paper: "fNIRS was used to record the concentration of oxyhemoglobin (HbO) across 81 channels of the whole brain"; Homer .nirs SD.MeasList 162 rows | stated |
-
-- Wavelengths (nm): Homer .nirs copies agree: SD.Lambda = [760 850] (folders 1 and 20 checked)
-- Sampling frequency (Hz): 24 time-multiplexed sources (Steps=24); Homer .nirs time step 0.384 s = 2.60417 Hz. The paper abstract does not state a rate.
-- Device: Paper: Ge Q., Li X., Yu M., Shen Q., Zhou H., Lu J. (2024) 'The effect of empathy on emotional response to Pipa music: Evidence from fNIRS', ChinaXiv:202411.00062, doi:10.12074/202411.00062 (abstract read; full text not retrievable on 2026-11)
-- Channel kinds: The paper analysed HbO only; no Hb values are in the converted files.
-- Channel layout: ChanDis in the header lists 30.0 mm for all 81 channels (NIRStar default, not measured distances)
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 1305 events over all runs, one events.tsv per run with events. For 45 runs the events come from release files other than the recording file or from the schedule the release states (see the notes below); the SNIRF stim groups are kept as in the source.
-- 1 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- trial_type is the NIRx trigger code of the release .evt files (1, 2, 3, 4; one 7 in sub-33 and sub-43). The release does not define the codes. Paper: 14 Pipa excerpts, 7 of positive and 7 of negative emotional valence, each followed by ratings; codes 2 and 4 occur 7 times each and code 3 14 times, but the mapping of codes to valence or to excerpt and rating periods is not stated. Event durations are not stated (n/a).
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 16; 20; 4; 1; 17; 18; 19; 2; 21; 22; 23; 3.
-
-## Known gaps
-
-- folder 20 has no NIRx light-intensity files (.wl1/.wl2) in the release: 45 of the 46 participant folders are converted; the paper reports 49 participants.
-- group (high / low empathy) and demographics are in the release SPSS table (.sav) and are not joined to participants.tsv.
-- optode positions are not converted: the release has the NIRx template positions of the probe (probeInfo.mat, digpts.txt), the same for every participant; the NIRx .hdr/.wl files hold none.
-- the SNIRF stim groups hold the NIRStar header markers as recorded online; events.tsv holds the release .evt events (see Events).
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/sciencedb_670f27aa129fd9344a03237b/: provenance and manifest files from the source release (redundant raw NIRx/E-Prime/SPSS files carrying day-level acquisition dates omitted; available at https://doi.org/10.57760/sciencedb.14924) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.12074/202411.00062
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 45 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
-
+The retained `sourcedata/` directory contains provenance manifests and one source table; the source-release manifests describe additional files omitted from this copy. The conversion code and quality-control reports are retained under `code/`, and the NeuralReport summary is retained under `derivatives/neuralreport/`.
 
 ## Directory layout
 
-- `sub-01/` .. `sub-46/` (`45` subjects): BIDS subject directories holding recording files, sidecar JSONs, channels, events, and montage tables.
-- `participants.tsv`, `participants.json`: Participant metadata for all `45` subjects.
-- `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
-- `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+The following is the complete working-tree inventory, excluding Git internals:
+
+- `.bidsignore`
+- `.gitattributes`
+- `.github/`
+- `.github/workflows/`
+- `.github/workflows/bids-validation.yml`
+- `.github/workflows/pr-merge.yml`
+- `.github/workflows/version-check.yml`
+- `.gitignore`
+- `.nemar/`
+- `.nemar/metadata.json`
+- `CHANGES`
+- `LICENSE`
+- `README.md`
+- `code/`
+- `code/README`
+- `code/conversion/`
+- `code/conversion/inputs/`
+- `code/conversion/inputs/census_row.json`
+- `code/conversion/inputs/plan_row.json`
+- `code/conversion/reproduce.py`
+- `code/conversion/requirements.txt`
+- `code/conversion/run.sh`
+- `code/conversion/scripts/`
+- `code/conversion/scripts/fnirs500/`
+- `code/conversion/scripts/fnirs500/census.py`
+- `code/conversion/scripts/fnirs500/census_build.py`
+- `code/conversion/scripts/fnirs500/census_curation.py`
+- `code/conversion/scripts/fnirs500/census_fields.py`
+- `code/conversion/scripts/fnirs500/census_meta.py`
+- `code/conversion/scripts/fnirs500/census_positions.py`
+- `code/conversion/scripts/fnirs500/classify.py`
+- `code/conversion/scripts/fnirs500/common.py`
+- `code/conversion/scripts/fnirs500/containers_report.py`
+- `code/conversion/scripts/fnirs500/download.py`
+- `code/conversion/scripts/fnirs500/figshare_details.py`
+- `code/conversion/scripts/fnirs500/harvest_sources.py`
+- `code/conversion/scripts/fnirs500/literature500.py`
+- `code/conversion/scripts/fnirs500/manifest.py`
+- `code/conversion/scripts/fnirs500/merge_extra.py`
+- `code/conversion/scripts/fnirs500/next_wave.py`
+- `code/conversion/scripts/fnirs500/open_containers.py`
+- `code/conversion/scripts/fnirs500/osf_children.py`
+- `code/conversion/scripts/fnirs500/papers_collect.py`
+- `code/conversion/scripts/fnirs500/papers_exa.py`
+- `code/conversion/scripts/fnirs500/papers_extract.py`
+- `code/conversion/scripts/fnirs500/papers_lib.py`
+- `code/conversion/scripts/fnirs500/papers_link.py`
+- `code/conversion/scripts/fnirs500/report.py`
+- `code/conversion/scripts/fnirs500/resolve_urls.py`
+- `code/conversion/scripts/fnirs500/verify.py`
+- `code/conversion/scripts/fnirs500/zenodo_harvest.py`
+- `code/conversion/scripts/fnirs500/zenodo_probe.py`
+- `code/conversion/scripts/fnirs500/zenodo_report.py`
+- `code/conversion/scripts/fnirs_bids/`
+- `code/conversion/scripts/fnirs_bids/__init__.py`
+- `code/conversion/scripts/fnirs_bids/bids_writer.py`
+- `code/conversion/scripts/fnirs_bids/configs/`
+- `code/conversion/scripts/fnirs_bids/configs/sciencedb_670f27aa129fd9344a03237b.json`
+- `code/conversion/scripts/fnirs_bids/convert.py`
+- `code/conversion/scripts/fnirs_bids/dataset_text.py`
+- `code/conversion/scripts/fnirs_bids/facts.py`
+- `code/conversion/scripts/fnirs_bids/gate.py`
+- `code/conversion/scripts/fnirs_bids/model.py`
+- `code/conversion/scripts/fnirs_bids/packet.py`
+- `code/conversion/scripts/fnirs_bids/privacy.py`
+- `code/conversion/scripts/fnirs_bids/readers.py`
+- `code/conversion/scripts/fnirs_bids/readers_artinis.py`
+- `code/conversion/scripts/fnirs_bids/readers_epochs.py`
+- `code/conversion/scripts/fnirs_bids/readers_extra.py`
+- `code/conversion/scripts/fnirs_bids/readers_shimadzu_omm.py`
+- `code/conversion/scripts/fnirs_bids/readers_table.py`
+- `code/conversion/scripts/fnirs_bids/readers_vendor.py`
+- `code/conversion/scripts/fnirs_bids/snirf_io.py`
+- `code/conversion/scripts/fnirs_bids/stage.py`
+- `code/facts.json`
+- `code/pipeline/`
+- `code/pipeline/convert_gate.sh`
+- `code/pipeline/enrich.py`
+- `code/pipeline/enrich_paper.py`
+- `code/pipeline/fnirs_datescan.py`
+- `code/pipeline/fnirs_deposit.sh`
+- `code/pipeline/loadcheck.py`
+- `code/pipeline/qc.py`
+- `code/pipeline/runner.sh`
+- `code/processing/`
+- `code/processing/README`
+- `code/processing/config.py`
+- `code/processing/fnirs_pipeline.py`
+- `code/qc/`
+- `code/qc/README`
+- `code/qc/channels.json`
+- `code/qc/recordings.tsv`
+- `code/qc/units.json`
+- `code/review/`
+- `code/review/GATE.txt`
+- `code/review/REVIEW_PASS.txt`
+- `code/review/VERIFY_OK.txt`
+- `code/review/conv_conversion_report.json`
+- `code/review/conv_gate_report.json`
+- `code/review/conv_validator.json`
+- `code/review/loadcheck.json`
+- `code/summary.json`
+- `dataset_description.json`
+- `derivatives/`
+- `derivatives/neuralreport/`
+- `derivatives/neuralreport/README.md`
+- `derivatives/neuralreport/dataset_description.json`
+- `derivatives/neuralreport/report.html`
+- `derivatives/neuralreport/summary.json`
+- `participants.json`
+- `participants.tsv`
+- `sourcedata/`
+- `sourcedata/LICENCE-source.txt`
+- `sourcedata/README`
+- `sourcedata/sciencedb_670f27aa129fd9344a03237b/`
+- `sourcedata/sciencedb_670f27aa129fd9344a03237b/EXCLUDED.tsv`
+- `sourcedata/sciencedb_670f27aa129fd9344a03237b/MANIFEST.tsv`
+- `sourcedata/sciencedb_670f27aa129fd9344a03237b/V1/`
+- `sourcedata/sciencedb_670f27aa129fd9344a03237b/V1/行为和脑数据n=46 原始数据.sav`
+- `sub-01/`
+- `sub-01/nirs/`
+- `sub-01/nirs/sub-01_coordsystem.json`
+- `sub-01/nirs/sub-01_optodes.tsv`
+- `sub-01/nirs/sub-01_task-music_channels.tsv`
+- `sub-01/nirs/sub-01_task-music_events.tsv`
+- `sub-01/nirs/sub-01_task-music_nirs.json`
+- `sub-01/nirs/sub-01_task-music_nirs.snirf`
+- `sub-02/`
+- `sub-02/nirs/`
+- `sub-02/nirs/sub-02_coordsystem.json`
+- `sub-02/nirs/sub-02_optodes.tsv`
+- `sub-02/nirs/sub-02_task-music_channels.tsv`
+- `sub-02/nirs/sub-02_task-music_events.tsv`
+- `sub-02/nirs/sub-02_task-music_nirs.json`
+- `sub-02/nirs/sub-02_task-music_nirs.snirf`
+- `sub-03/`
+- `sub-03/nirs/`
+- `sub-03/nirs/sub-03_coordsystem.json`
+- `sub-03/nirs/sub-03_optodes.tsv`
+- `sub-03/nirs/sub-03_task-music_channels.tsv`
+- `sub-03/nirs/sub-03_task-music_events.tsv`
+- `sub-03/nirs/sub-03_task-music_nirs.json`
+- `sub-03/nirs/sub-03_task-music_nirs.snirf`
+- `sub-04/`
+- `sub-04/nirs/`
+- `sub-04/nirs/sub-04_coordsystem.json`
+- `sub-04/nirs/sub-04_optodes.tsv`
+- `sub-04/nirs/sub-04_task-music_channels.tsv`
+- `sub-04/nirs/sub-04_task-music_events.tsv`
+- `sub-04/nirs/sub-04_task-music_nirs.json`
+- `sub-04/nirs/sub-04_task-music_nirs.snirf`
+- `sub-05/`
+- `sub-05/nirs/`
+- `sub-05/nirs/sub-05_coordsystem.json`
+- `sub-05/nirs/sub-05_optodes.tsv`
+- `sub-05/nirs/sub-05_task-music_channels.tsv`
+- `sub-05/nirs/sub-05_task-music_events.tsv`
+- `sub-05/nirs/sub-05_task-music_nirs.json`
+- `sub-05/nirs/sub-05_task-music_nirs.snirf`
+- `sub-06/`
+- `sub-06/nirs/`
+- `sub-06/nirs/sub-06_coordsystem.json`
+- `sub-06/nirs/sub-06_optodes.tsv`
+- `sub-06/nirs/sub-06_task-music_channels.tsv`
+- `sub-06/nirs/sub-06_task-music_events.tsv`
+- `sub-06/nirs/sub-06_task-music_nirs.json`
+- `sub-06/nirs/sub-06_task-music_nirs.snirf`
+- `sub-07/`
+- `sub-07/nirs/`
+- `sub-07/nirs/sub-07_coordsystem.json`
+- `sub-07/nirs/sub-07_optodes.tsv`
+- `sub-07/nirs/sub-07_task-music_channels.tsv`
+- `sub-07/nirs/sub-07_task-music_events.tsv`
+- `sub-07/nirs/sub-07_task-music_nirs.json`
+- `sub-07/nirs/sub-07_task-music_nirs.snirf`
+- `sub-08/`
+- `sub-08/nirs/`
+- `sub-08/nirs/sub-08_coordsystem.json`
+- `sub-08/nirs/sub-08_optodes.tsv`
+- `sub-08/nirs/sub-08_task-music_channels.tsv`
+- `sub-08/nirs/sub-08_task-music_events.tsv`
+- `sub-08/nirs/sub-08_task-music_nirs.json`
+- `sub-08/nirs/sub-08_task-music_nirs.snirf`
+- `sub-09/`
+- `sub-09/nirs/`
+- `sub-09/nirs/sub-09_coordsystem.json`
+- `sub-09/nirs/sub-09_optodes.tsv`
+- `sub-09/nirs/sub-09_task-music_channels.tsv`
+- `sub-09/nirs/sub-09_task-music_events.tsv`
+- `sub-09/nirs/sub-09_task-music_nirs.json`
+- `sub-09/nirs/sub-09_task-music_nirs.snirf`
+- `sub-10/`
+- `sub-10/nirs/`
+- `sub-10/nirs/sub-10_coordsystem.json`
+- `sub-10/nirs/sub-10_optodes.tsv`
+- `sub-10/nirs/sub-10_task-music_channels.tsv`
+- `sub-10/nirs/sub-10_task-music_events.tsv`
+- `sub-10/nirs/sub-10_task-music_nirs.json`
+- `sub-10/nirs/sub-10_task-music_nirs.snirf`
+- `sub-11/`
+- `sub-11/nirs/`
+- `sub-11/nirs/sub-11_coordsystem.json`
+- `sub-11/nirs/sub-11_optodes.tsv`
+- `sub-11/nirs/sub-11_task-music_channels.tsv`
+- `sub-11/nirs/sub-11_task-music_events.tsv`
+- `sub-11/nirs/sub-11_task-music_nirs.json`
+- `sub-11/nirs/sub-11_task-music_nirs.snirf`
+- `sub-12/`
+- `sub-12/nirs/`
+- `sub-12/nirs/sub-12_coordsystem.json`
+- `sub-12/nirs/sub-12_optodes.tsv`
+- `sub-12/nirs/sub-12_task-music_channels.tsv`
+- `sub-12/nirs/sub-12_task-music_events.tsv`
+- `sub-12/nirs/sub-12_task-music_nirs.json`
+- `sub-12/nirs/sub-12_task-music_nirs.snirf`
+- `sub-13/`
+- `sub-13/nirs/`
+- `sub-13/nirs/sub-13_coordsystem.json`
+- `sub-13/nirs/sub-13_optodes.tsv`
+- `sub-13/nirs/sub-13_task-music_channels.tsv`
+- `sub-13/nirs/sub-13_task-music_events.tsv`
+- `sub-13/nirs/sub-13_task-music_nirs.json`
+- `sub-13/nirs/sub-13_task-music_nirs.snirf`
+- `sub-14/`
+- `sub-14/nirs/`
+- `sub-14/nirs/sub-14_coordsystem.json`
+- `sub-14/nirs/sub-14_optodes.tsv`
+- `sub-14/nirs/sub-14_task-music_channels.tsv`
+- `sub-14/nirs/sub-14_task-music_events.tsv`
+- `sub-14/nirs/sub-14_task-music_nirs.json`
+- `sub-14/nirs/sub-14_task-music_nirs.snirf`
+- `sub-15/`
+- `sub-15/nirs/`
+- `sub-15/nirs/sub-15_coordsystem.json`
+- `sub-15/nirs/sub-15_optodes.tsv`
+- `sub-15/nirs/sub-15_task-music_channels.tsv`
+- `sub-15/nirs/sub-15_task-music_events.tsv`
+- `sub-15/nirs/sub-15_task-music_nirs.json`
+- `sub-15/nirs/sub-15_task-music_nirs.snirf`
+- `sub-16/`
+- `sub-16/nirs/`
+- `sub-16/nirs/sub-16_coordsystem.json`
+- `sub-16/nirs/sub-16_optodes.tsv`
+- `sub-16/nirs/sub-16_task-music_channels.tsv`
+- `sub-16/nirs/sub-16_task-music_events.tsv`
+- `sub-16/nirs/sub-16_task-music_nirs.json`
+- `sub-16/nirs/sub-16_task-music_nirs.snirf`
+- `sub-17/`
+- `sub-17/nirs/`
+- `sub-17/nirs/sub-17_coordsystem.json`
+- `sub-17/nirs/sub-17_optodes.tsv`
+- `sub-17/nirs/sub-17_task-music_channels.tsv`
+- `sub-17/nirs/sub-17_task-music_events.tsv`
+- `sub-17/nirs/sub-17_task-music_nirs.json`
+- `sub-17/nirs/sub-17_task-music_nirs.snirf`
+- `sub-18/`
+- `sub-18/nirs/`
+- `sub-18/nirs/sub-18_coordsystem.json`
+- `sub-18/nirs/sub-18_optodes.tsv`
+- `sub-18/nirs/sub-18_task-music_channels.tsv`
+- `sub-18/nirs/sub-18_task-music_events.tsv`
+- `sub-18/nirs/sub-18_task-music_nirs.json`
+- `sub-18/nirs/sub-18_task-music_nirs.snirf`
+- `sub-19/`
+- `sub-19/nirs/`
+- `sub-19/nirs/sub-19_coordsystem.json`
+- `sub-19/nirs/sub-19_optodes.tsv`
+- `sub-19/nirs/sub-19_task-music_channels.tsv`
+- `sub-19/nirs/sub-19_task-music_events.tsv`
+- `sub-19/nirs/sub-19_task-music_nirs.json`
+- `sub-19/nirs/sub-19_task-music_nirs.snirf`
+- `sub-21/`
+- `sub-21/nirs/`
+- `sub-21/nirs/sub-21_coordsystem.json`
+- `sub-21/nirs/sub-21_optodes.tsv`
+- `sub-21/nirs/sub-21_task-music_channels.tsv`
+- `sub-21/nirs/sub-21_task-music_events.tsv`
+- `sub-21/nirs/sub-21_task-music_nirs.json`
+- `sub-21/nirs/sub-21_task-music_nirs.snirf`
+- `sub-22/`
+- `sub-22/nirs/`
+- `sub-22/nirs/sub-22_coordsystem.json`
+- `sub-22/nirs/sub-22_optodes.tsv`
+- `sub-22/nirs/sub-22_task-music_channels.tsv`
+- `sub-22/nirs/sub-22_task-music_events.tsv`
+- `sub-22/nirs/sub-22_task-music_nirs.json`
+- `sub-22/nirs/sub-22_task-music_nirs.snirf`
+- `sub-23/`
+- `sub-23/nirs/`
+- `sub-23/nirs/sub-23_coordsystem.json`
+- `sub-23/nirs/sub-23_optodes.tsv`
+- `sub-23/nirs/sub-23_task-music_channels.tsv`
+- `sub-23/nirs/sub-23_task-music_events.tsv`
+- `sub-23/nirs/sub-23_task-music_nirs.json`
+- `sub-23/nirs/sub-23_task-music_nirs.snirf`
+- `sub-24/`
+- `sub-24/nirs/`
+- `sub-24/nirs/sub-24_coordsystem.json`
+- `sub-24/nirs/sub-24_optodes.tsv`
+- `sub-24/nirs/sub-24_task-music_channels.tsv`
+- `sub-24/nirs/sub-24_task-music_events.tsv`
+- `sub-24/nirs/sub-24_task-music_nirs.json`
+- `sub-24/nirs/sub-24_task-music_nirs.snirf`
+- `sub-25/`
+- `sub-25/nirs/`
+- `sub-25/nirs/sub-25_coordsystem.json`
+- `sub-25/nirs/sub-25_optodes.tsv`
+- `sub-25/nirs/sub-25_task-music_channels.tsv`
+- `sub-25/nirs/sub-25_task-music_events.tsv`
+- `sub-25/nirs/sub-25_task-music_nirs.json`
+- `sub-25/nirs/sub-25_task-music_nirs.snirf`
+- `sub-26/`
+- `sub-26/nirs/`
+- `sub-26/nirs/sub-26_coordsystem.json`
+- `sub-26/nirs/sub-26_optodes.tsv`
+- `sub-26/nirs/sub-26_task-music_channels.tsv`
+- `sub-26/nirs/sub-26_task-music_events.tsv`
+- `sub-26/nirs/sub-26_task-music_nirs.json`
+- `sub-26/nirs/sub-26_task-music_nirs.snirf`
+- `sub-27/`
+- `sub-27/nirs/`
+- `sub-27/nirs/sub-27_coordsystem.json`
+- `sub-27/nirs/sub-27_optodes.tsv`
+- `sub-27/nirs/sub-27_task-music_channels.tsv`
+- `sub-27/nirs/sub-27_task-music_events.tsv`
+- `sub-27/nirs/sub-27_task-music_nirs.json`
+- `sub-27/nirs/sub-27_task-music_nirs.snirf`
+- `sub-28/`
+- `sub-28/nirs/`
+- `sub-28/nirs/sub-28_coordsystem.json`
+- `sub-28/nirs/sub-28_optodes.tsv`
+- `sub-28/nirs/sub-28_task-music_channels.tsv`
+- `sub-28/nirs/sub-28_task-music_events.tsv`
+- `sub-28/nirs/sub-28_task-music_nirs.json`
+- `sub-28/nirs/sub-28_task-music_nirs.snirf`
+- `sub-29/`
+- `sub-29/nirs/`
+- `sub-29/nirs/sub-29_coordsystem.json`
+- `sub-29/nirs/sub-29_optodes.tsv`
+- `sub-29/nirs/sub-29_task-music_channels.tsv`
+- `sub-29/nirs/sub-29_task-music_events.tsv`
+- `sub-29/nirs/sub-29_task-music_nirs.json`
+- `sub-29/nirs/sub-29_task-music_nirs.snirf`
+- `sub-30/`
+- `sub-30/nirs/`
+- `sub-30/nirs/sub-30_coordsystem.json`
+- `sub-30/nirs/sub-30_optodes.tsv`
+- `sub-30/nirs/sub-30_task-music_channels.tsv`
+- `sub-30/nirs/sub-30_task-music_events.tsv`
+- `sub-30/nirs/sub-30_task-music_nirs.json`
+- `sub-30/nirs/sub-30_task-music_nirs.snirf`
+- `sub-31/`
+- `sub-31/nirs/`
+- `sub-31/nirs/sub-31_coordsystem.json`
+- `sub-31/nirs/sub-31_optodes.tsv`
+- `sub-31/nirs/sub-31_task-music_channels.tsv`
+- `sub-31/nirs/sub-31_task-music_events.tsv`
+- `sub-31/nirs/sub-31_task-music_nirs.json`
+- `sub-31/nirs/sub-31_task-music_nirs.snirf`
+- `sub-32/`
+- `sub-32/nirs/`
+- `sub-32/nirs/sub-32_coordsystem.json`
+- `sub-32/nirs/sub-32_optodes.tsv`
+- `sub-32/nirs/sub-32_task-music_channels.tsv`
+- `sub-32/nirs/sub-32_task-music_events.tsv`
+- `sub-32/nirs/sub-32_task-music_nirs.json`
+- `sub-32/nirs/sub-32_task-music_nirs.snirf`
+- `sub-33/`
+- `sub-33/nirs/`
+- `sub-33/nirs/sub-33_coordsystem.json`
+- `sub-33/nirs/sub-33_optodes.tsv`
+- `sub-33/nirs/sub-33_task-music_channels.tsv`
+- `sub-33/nirs/sub-33_task-music_events.tsv`
+- `sub-33/nirs/sub-33_task-music_nirs.json`
+- `sub-33/nirs/sub-33_task-music_nirs.snirf`
+- `sub-34/`
+- `sub-34/nirs/`
+- `sub-34/nirs/sub-34_coordsystem.json`
+- `sub-34/nirs/sub-34_optodes.tsv`
+- `sub-34/nirs/sub-34_task-music_channels.tsv`
+- `sub-34/nirs/sub-34_task-music_events.tsv`
+- `sub-34/nirs/sub-34_task-music_nirs.json`
+- `sub-34/nirs/sub-34_task-music_nirs.snirf`
+- `sub-35/`
+- `sub-35/nirs/`
+- `sub-35/nirs/sub-35_coordsystem.json`
+- `sub-35/nirs/sub-35_optodes.tsv`
+- `sub-35/nirs/sub-35_task-music_channels.tsv`
+- `sub-35/nirs/sub-35_task-music_events.tsv`
+- `sub-35/nirs/sub-35_task-music_nirs.json`
+- `sub-35/nirs/sub-35_task-music_nirs.snirf`
+- `sub-36/`
+- `sub-36/nirs/`
+- `sub-36/nirs/sub-36_coordsystem.json`
+- `sub-36/nirs/sub-36_optodes.tsv`
+- `sub-36/nirs/sub-36_task-music_channels.tsv`
+- `sub-36/nirs/sub-36_task-music_events.tsv`
+- `sub-36/nirs/sub-36_task-music_nirs.json`
+- `sub-36/nirs/sub-36_task-music_nirs.snirf`
+- `sub-37/`
+- `sub-37/nirs/`
+- `sub-37/nirs/sub-37_coordsystem.json`
+- `sub-37/nirs/sub-37_optodes.tsv`
+- `sub-37/nirs/sub-37_task-music_channels.tsv`
+- `sub-37/nirs/sub-37_task-music_events.tsv`
+- `sub-37/nirs/sub-37_task-music_nirs.json`
+- `sub-37/nirs/sub-37_task-music_nirs.snirf`
+- `sub-38/`
+- `sub-38/nirs/`
+- `sub-38/nirs/sub-38_coordsystem.json`
+- `sub-38/nirs/sub-38_optodes.tsv`
+- `sub-38/nirs/sub-38_task-music_channels.tsv`
+- `sub-38/nirs/sub-38_task-music_events.tsv`
+- `sub-38/nirs/sub-38_task-music_nirs.json`
+- `sub-38/nirs/sub-38_task-music_nirs.snirf`
+- `sub-39/`
+- `sub-39/nirs/`
+- `sub-39/nirs/sub-39_coordsystem.json`
+- `sub-39/nirs/sub-39_optodes.tsv`
+- `sub-39/nirs/sub-39_task-music_channels.tsv`
+- `sub-39/nirs/sub-39_task-music_events.tsv`
+- `sub-39/nirs/sub-39_task-music_nirs.json`
+- `sub-39/nirs/sub-39_task-music_nirs.snirf`
+- `sub-40/`
+- `sub-40/nirs/`
+- `sub-40/nirs/sub-40_coordsystem.json`
+- `sub-40/nirs/sub-40_optodes.tsv`
+- `sub-40/nirs/sub-40_task-music_channels.tsv`
+- `sub-40/nirs/sub-40_task-music_events.tsv`
+- `sub-40/nirs/sub-40_task-music_nirs.json`
+- `sub-40/nirs/sub-40_task-music_nirs.snirf`
+- `sub-41/`
+- `sub-41/nirs/`
+- `sub-41/nirs/sub-41_coordsystem.json`
+- `sub-41/nirs/sub-41_optodes.tsv`
+- `sub-41/nirs/sub-41_task-music_channels.tsv`
+- `sub-41/nirs/sub-41_task-music_events.tsv`
+- `sub-41/nirs/sub-41_task-music_nirs.json`
+- `sub-41/nirs/sub-41_task-music_nirs.snirf`
+- `sub-42/`
+- `sub-42/nirs/`
+- `sub-42/nirs/sub-42_coordsystem.json`
+- `sub-42/nirs/sub-42_optodes.tsv`
+- `sub-42/nirs/sub-42_task-music_channels.tsv`
+- `sub-42/nirs/sub-42_task-music_events.tsv`
+- `sub-42/nirs/sub-42_task-music_nirs.json`
+- `sub-42/nirs/sub-42_task-music_nirs.snirf`
+- `sub-43/`
+- `sub-43/nirs/`
+- `sub-43/nirs/sub-43_coordsystem.json`
+- `sub-43/nirs/sub-43_optodes.tsv`
+- `sub-43/nirs/sub-43_task-music_channels.tsv`
+- `sub-43/nirs/sub-43_task-music_events.tsv`
+- `sub-43/nirs/sub-43_task-music_nirs.json`
+- `sub-43/nirs/sub-43_task-music_nirs.snirf`
+- `sub-44/`
+- `sub-44/nirs/`
+- `sub-44/nirs/sub-44_coordsystem.json`
+- `sub-44/nirs/sub-44_optodes.tsv`
+- `sub-44/nirs/sub-44_task-music_channels.tsv`
+- `sub-44/nirs/sub-44_task-music_events.tsv`
+- `sub-44/nirs/sub-44_task-music_nirs.json`
+- `sub-44/nirs/sub-44_task-music_nirs.snirf`
+- `sub-45/`
+- `sub-45/nirs/`
+- `sub-45/nirs/sub-45_coordsystem.json`
+- `sub-45/nirs/sub-45_optodes.tsv`
+- `sub-45/nirs/sub-45_task-music_channels.tsv`
+- `sub-45/nirs/sub-45_task-music_events.tsv`
+- `sub-45/nirs/sub-45_task-music_nirs.json`
+- `sub-45/nirs/sub-45_task-music_nirs.snirf`
+- `sub-46/`
+- `sub-46/nirs/`
+- `sub-46/nirs/sub-46_coordsystem.json`
+- `sub-46/nirs/sub-46_optodes.tsv`
+- `sub-46/nirs/sub-46_task-music_channels.tsv`
+- `sub-46/nirs/sub-46_task-music_events.tsv`
+- `sub-46/nirs/sub-46_task-music_nirs.json`
+- `sub-46/nirs/sub-46_task-music_nirs.snirf`
+- `task-music_events.json`

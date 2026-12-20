@@ -1,6 +1,6 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, subagent b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related lane outputs (<PATH_TO_DATA>/extra, worker process b098fd36) into <PATH_TO_DATA>/verify (idempotent).
 
-    python3 merge_extra.py R5
+    python3 merge_extra.py PATH_TO_DATA
 
 - verify/candidates.base.jsonl: backup of candidates.jsonl taken the first time this runs.
 - verify/candidates.jsonl = current candidates.jsonl + extra/verify/candidates.jsonl rows whose cid is not present yet

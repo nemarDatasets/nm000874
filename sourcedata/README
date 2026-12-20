@@ -1,26 +1,19 @@
-# sourcedata of this NEMAR copy
+# Sourcedata inventory
 
-## sciencedb_670f27aa129fd9344a03237b/: selected provenance and metadata files from the source release
+This directory contains the retained source-release licence note, provenance manifests, and one source data file. Files are retained in place for provenance; no source file is removed by this curation.
 
-- Source: sciencedb sciencedb:670f27aa129fd9344a03237b, DOI https://doi.org/10.57760/sciencedb.14924, URL https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777
-- Title (repository metadata): Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)
-- Retrieved: 2026-11-05T01:22:29Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 1364 of 1364 original files (6,840,883,912 of 6,840,883,912 bytes), same relative paths as released.
-- Checksums: sciencedb_670f27aa129fd9344a03237b/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 1364}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 1366 files) are not part of the release and are not included.
+## Retained files
 
-## Privacy screen of the original files
+- `LICENCE-source.txt`: source-repository CC-BY-4.0 statement.
+- `sciencedb_670f27aa129fd9344a03237b/EXCLUDED.tsv`: manifest of source-release files omitted from this copy.
+- `sciencedb_670f27aa129fd9344a03237b/MANIFEST.tsv`: source-release checksum and screening manifest, with date literals neutralized in this copy.
+- `sciencedb_670f27aa129fd9344a03237b/V1/行为和脑数据n=46 原始数据.sav`: retained source table.
 
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: sciencedb_670f27aa129fd9344a03237b/EXCLUDED.tsv.
-- Dates and times: 1270 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
+## Source release
 
-## Paper
+- Title: Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data).
+- DOI: https://doi.org/10.57760/sciencedb.14924
+- URL: https://www.scidb.cn/en/detail?dataSetId=08be4b5830104bcfa4d337a07a62a777
+- Licence: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode).
 
-- Not included as PDF (no_oa_pdf_location: no open-access PDF found). Citation: ,  , https://doi.org/10.12074/202411.00062.
-
-## Omitted source files (2026-12-02)
-
-- Omitted 1363 redundant raw NIRx, E-Prime (.edat3), and SPSS (.sav) source files from sourcedata/sciencedb_670f27aa129fd9344a03237b/ (which carried day-level NIRx acquisition dates and unscreened formats); all 45 converted BIDS SNIRF recordings are preserved signal-identically and the original release remains at https://doi.org/10.57760/sciencedb.14924.
+The source manifests document the larger release and its omitted files. The BIDS conversion preserves 45 SNIRF recordings in the subject directories; source acquisition dates and operational provenance identifiers are not reproduced in this documentation.

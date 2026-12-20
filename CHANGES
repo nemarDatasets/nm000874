@@ -1,3 +1,6 @@
+1.0.12	2026-12-20
+	- Scrubbed operational identifiers and hardcoded paths from code and sourcedata documentation, reconciled the whole-repository inventory, and refreshed the official NEMAR LICENSE.
+
 1.0.11	2026-12-20
 	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
 
