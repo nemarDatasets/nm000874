@@ -1,3 +1,6 @@
+1.0.16	2026-12-20
+	- Aligned README sampling-rate wording with the 2.60417 Hz SamplingFrequency recorded in every NIRS sidecar.
+
 1.0.12	2026-12-20
 	- Scrubbed operational identifiers and hardcoded paths from code and sourcedata documentation, reconciled the whole-repository inventory, and refreshed the official NEMAR LICENSE.
 
