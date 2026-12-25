@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)",
-  "description": "This dataset contains behavioural and functional near-infrared spectroscopy (fNIRS) recordings from 45 participants listening to Pipa music, collected to examine how empathy influences emotional responses to music. It is a BIDS-NIRS (SNIRF) conversion of the ScienceDB release, recorded with a 162-channel NIRx system at about 2.6 Hz during a music listening task.",
-  "methods_description": "fNIRS data were recorded with a NIRx NIRScoutX 64x32 device (162 channels, 2.60417 Hz sampling rate) during a music task. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling, and trigger events were preserved in event tables.",
+  "description": "A BIDS-NIRS release of a behavioural and functional near-infrared spectroscopy (fNIRS) dataset examining how empathy influences emotional responses to Pipa (Chinese lute) music. It contains task-music SNIRF recordings from 45 participants, acquired with a NIRx NIRScoutX 64x32 system at 2.6 Hz across 162 channels. The data were converted from the original ScienceDB release without filtering or resampling.",
+  "methods_description": "fNIRS recordings were acquired with a NIRx NIRScoutX 64x32 device at a sampling rate of 2.60417 Hz with 162 channels per recording. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling, and trigger events were preserved in event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,23 +19,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "empathy"
     },
     {
-      "term": "Empathy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
-    },
-    {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+      "term": "music"
     },
     {
       "term": "emotion"
     },
     {
       "term": "Pipa"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -73,12 +69,11 @@
     ".json",
     ".md",
     ".py",
-    ".sav",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "095fb8238300200fd0f6b94830353484f39573ec6374dd1c701b6f12ffc96e3d"
+  "source_hash": "f44425a985a40d4507d6364eddb13bf8a88af6a21348cfb83d83ce44a71a2a44"
 }
