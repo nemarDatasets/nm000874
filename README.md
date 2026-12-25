@@ -1,5 +1,7 @@
 # Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR BIDS-NIRS release of the ScienceDB dataset identified by DOI [10.57760/sciencedb.14924](https://doi.org/10.57760/sciencedb.14924). The dataset is licensed CC-BY-4.0.
 
 ## At a glance

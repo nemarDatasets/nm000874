@@ -1,5 +1,0 @@
-Licence of the original release (sciencedb:670f27aa129fd9344a03237b) as stated by the source: CC-BY-4.0
-Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
-Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open
-This NEMAR dataset copy retains the source licence statement. It is not a substitute for the original release; obtain the source data from the repository identified above.
