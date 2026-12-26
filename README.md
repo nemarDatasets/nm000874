@@ -29,4 +29,9 @@ Every recording has 162 channels and the same `SamplingFrequency`: `2.60417` Hz,
 
 The 45 NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. Event tables preserve converted trigger events. Optode coordinates are unavailable in the source recordings and are represented as `n/a` in the optode tables.
 
-The retained `sourcedata/` directory contains provenance manifests and one source table. Conversion code and quality-control reports are under `code/`; the NeuralReport summary is under `derivatives/neuralreport/`.
+Conversion code and quality-control reports are under `code/`; the NeuralReport summary is under `derivatives/neuralreport/`.
+
+## Notes on Converted Runs and Channel Quality
+
+- Folder 20 has no NIRx light-intensity files (`.wl1`/`.wl2`) in the release, so 45 of the 46 participant folders are converted (the 46th source run has no signal files).
+- In `sub-17`, four channels (0-indexed channels 36, 37, 40, and 41) have very weak signal amplitude (~0.5%–1.3% of the median) and are marked `bad` with `status_description: "very weak signal"` in `sub-17/nirs/sub-17_task-music_channels.tsv`.
