@@ -1,4 +1,6 @@
 1.0.16	2026-12-20
+  - 2026-12-26 NEMAR admin edit: README states that the behavioural data are not included and no longer refers to statements about sourcedata/.
+  - 2026-12-26: marked four very weak channels of sub-17 as bad and noted in the README why sub-20 is missing. No recording or event file changed.
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned README sampling-rate wording with the 2.60417 Hz SamplingFrequency recorded in every NIRS sidecar.
 
