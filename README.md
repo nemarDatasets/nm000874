@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000874-blue)](https://doi.org/10.82901/nemar.nm000874)
+
 # Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)
 
 The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25.
