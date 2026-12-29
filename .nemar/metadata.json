@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 participants listening to Pipa music, collected to study how empathy affects emotional responses to music. It is a BIDS-NIRS (SNIRF) conversion of the ScienceDB release, recorded with a NIRx NIRScoutX 64x32 system at about 2.6 Hz across 162 channels. The behavioural data from the original release are not included.",
-  "methods_description": "fNIRS data were recorded with a NIRx Medizintechnik NIRScoutX 64x32 device at a sampling rate of 2.60417 Hz with 162 channels per recording during a music listening task. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 participants listening to Pipa music, collected to examine how empathy affects emotional responses to music. It is a BIDS-NIRS (SNIRF) conversion of a ScienceDB release, with 162 channels recorded on a NIRx NIRScoutX 64x32 system at about 2.6 Hz. The behavioural data are not included in this copy.",
+  "methods_description": "fNIRS was recorded with a NIRx Medizintechnik NIRScoutX 64x32 device, 162 channels per recording, at a sampling rate of 2.60417 Hz during a music listening task. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,7 @@
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -65,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "6.61 GB (1232 files)"
+    "333 MB (46 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +75,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cb703889fe9f9a4e20d1834c3fe363f6c139f3b9ffd4b3582d8b7f90ff68672e"
+  "source_hash": "ad68645fc10ca5184d79818cfacf256c73a4142e18f530be37c6c22e2ed4c9a2"
 }
