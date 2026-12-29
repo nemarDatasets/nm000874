@@ -20,7 +20,6 @@
     {
       "Name": "fnirs_bids converter (BIDS-NIRS conversion)",
       "Version": "f1ef712333",
-      "CodeURL": "https://github.com/example/fnirs-bids",
       "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
     }
   ],

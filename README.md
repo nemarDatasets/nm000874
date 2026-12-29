@@ -37,3 +37,4 @@ Conversion code and quality-control reports are under `code/`; the NeuralReport 
 
 - Folder 20 has no NIRx light-intensity files (`.wl1`/`.wl2`) in the release, so 45 of the 46 participant folders are converted (the 46th source run has no signal files).
 - In `sub-17`, four channels (0-indexed channels 36, 37, 40, and 41) have very weak signal amplitude (~0.5%–1.3% of the median) and are marked `bad` with `status_description: "very weak signal"` in `sub-17/nirs/sub-17_task-music_channels.tsv`.
+- In `sub-42`, `S5_D7` at 760 and 850 nm receives only about 0.5% of the typical light of the recording. Both rows stay `good`, because a heartbeat cannot be tested reliably at a sampling rate of 2.6 Hz. Check them before use.
