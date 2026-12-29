@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effects of empathy on emotional responses to Pipa music (behavioural and fNIRS data)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 participants listening to Pipa music, collected to examine how empathy affects emotional responses to music. It is a BIDS-NIRS (SNIRF) conversion of a ScienceDB release, with 162 channels recorded on a NIRx NIRScoutX 64x32 system at about 2.6 Hz. The behavioural data are not included in this copy.",
-  "methods_description": "fNIRS was recorded with a NIRx Medizintechnik NIRScoutX 64x32 device, 162 channels per recording, at a sampling rate of 2.60417 Hz during a music listening task. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 45 participants who listened to Pipa music, collected to study how empathy affects emotional responses to music. It is a BIDS-NIRS (SNIRF) conversion of a ScienceDB release, recorded with a NIRx NIRScoutX 64x32 system at 2.6 Hz across 162 channels. The behavioural data in the original release are not included in this copy.",
+  "methods_description": "fNIRS was recorded with a NIRx Medizintechnik NIRScoutX 64x32 device at a sampling rate of 2.60417 Hz with 162 channels per recording during a music listening task. The NIRx exports were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,25 @@
       "term": "fNIRS"
     },
     {
-      "term": "empathy"
+      "term": "Empathy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004645"
     },
     {
-      "term": "music"
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
     },
     {
-      "term": "Pipa"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "emotion"
+      "term": "Pipa music"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -43,7 +49,7 @@
     {
       "identifier": "10.12074/202411.00062",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000874",
@@ -75,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ad68645fc10ca5184d79818cfacf256c73a4142e18f530be37c6c22e2ed4c9a2"
+  "source_hash": "6280072554ce3610855ced8435ad2a4d5005f81c3df90b053a196a1bf179d219"
 }
